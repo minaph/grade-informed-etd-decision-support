@@ -1,6 +1,6 @@
 interface:
-  display_name: "概念モデリングの実務応用"
-  short_description: "概念モデリングを日常生活や各分野の判断・説明・レポート作成へ応用する"
+  display_name: "意思決定への奉仕"
+  short_description: "概念モデリングを基盤に意思決定者の理解・判断・行為を支援する"
   icon_small: "assets/icon.svg"
   icon_large: "assets/icon.svg"
   default_prompt: "$grade-informed-etd-decision-support を使い、この状況を目的に合うモデルで整理し、必要な比較や説明を根拠と条件が分かる形にまとめてください。"

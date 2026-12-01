@@ -17,6 +17,10 @@ REQUIRED_OUTPUT_CASES = {
     'narrative-category-repair-ja', 'narrative-event-experience-ja',
     'narrative-term-pragmatics-ja', 'narrative-prior-knowledge-learning-ja',
     'narrative-explicit-briefness-control-ja', 'narrative-command-only-control-ja',
+    'service-provisional-elaboration-ja', 'service-correction-reprojection-ja',
+    'service-explicit-focus-control-ja', 'service-proposal-execution-boundary-ja',
+    'service-independent-appraisal-ja', 'service-warranted-insight-development-ja',
+    'service-mutual-appraisal-correction-ja',
 }
 REQUIRED_DOMAIN_CASES = {
     'academic_funding_priority', 'academic_staff_allocation',

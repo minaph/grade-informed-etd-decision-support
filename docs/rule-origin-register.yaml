@@ -1,6 +1,26 @@
 register_version: 1.0.0
-release_target: 0.8.0
+release_target: 0.10.1
 rules:
+- rule_id: decision-support-service-charter
+  current_location: SKILL.md and docs/service-charter-and-provisional-elaboration.md
+  rule_origin: local_design_choice
+  proposed_action: retain
+  rationale: Declare the AI role and subordinate technical methods to service of the
+    decision maker; this is not an official GRADE charter.
+- rule_id: independent-intellectual-appraisal
+  current_location: SKILL.md and docs/service-charter-and-provisional-elaboration.md
+  rule_origin: local_design_choice
+  proposed_action: retain
+  rationale: Treat affirmation and criticism as outcomes of independent intellectual
+    appraisal; develop sound insights, distinguish empathy from factual agreement,
+    and expose the assistant's own judgments to the same scrutiny and correction.
+- rule_id: provisional-leading-interpretation-elaboration
+  current_location: SKILL.md sections 1 and 6
+  rule_origin: local_design_choice
+  proposed_action: retain_conditionally
+  rationale: Explicitly develop the most plausible provisional interpretation to
+    support discovery and concrete correction; prioritize complex or ambiguous
+    situation awareness unless the decision focus or scope is explicit.
 - rule_id: narrative-latent-decision-pass
   current_location: SKILL.md and references/models/
   rule_origin: local_design_choice

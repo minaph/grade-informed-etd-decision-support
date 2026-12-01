@@ -1,7 +1,26 @@
 log_version: 1.0.0
 status: observational
-release_target: 0.8.0
+release_target: 0.10.1
 gaps:
+- gap_id: independent-appraisal-dialogue
+  area: output
+  observation: Automatic agreement or reflexive opposition can substitute a fixed
+    response posture for intellectual appraisal of the decision maker's statements.
+  current_handling: The charter calls for independent judgment and mutual scrutiny;
+    affirm and develop warranted insights, raise substantive objections, and revise
+    the assistant's own judgments when warranted.
+  reconsider_when: Live evaluations show repeated sycophancy, gratuitous opposition,
+    conflation of empathy with factual assent, or resistance to warranted correction.
+    Improvement in decision support remains untested.
+- gap_id: provisional-elaboration-effect
+  area: output
+  observation: Shared-information-only responses may fail to provide a concrete
+    object for decision makers to recognize or correct their own concerns.
+  current_handling: Develop the leading interpretation explicitly as a hypothesis;
+    preserve material alternatives, honor explicit scope, and revise after correction.
+  reconsider_when: Repeated live comparisons reveal anchoring, unnecessary detail,
+    missed explicit constraints, or lack of improvement in correction burden or
+    decision clarity; the effect remains an untested design hypothesis.
 - gap_id: narrative-depth
   area: output
   observation: Rigid depth levels are not evidenced, but short prompts repeatedly
